@@ -4,7 +4,7 @@ izlog je ploča hiragane koja pjeva: dodir na slog pušta ga otpjevanog na njego
 upisani slogovi postaju kratka melodija s notnim zapisom. Glas je sintetiziran; stranica ne
 sadrži snimljeni glas.
 
-Ovo je izdanje od 7. studenoga 2026. Samoglasnike na sintetiziranim glasovima u njemu svira oscilator, pa držani ton nema šava.
+Ovo je izdanje od 19. studenoga 2026. Samoglasnike na sintetiziranim glasovima u njemu svira oscilator, pa držani ton nema šava.
 
 ## Autorska prava i korištenje
 
@@ -33,9 +33,12 @@ po pet tonova. Nazivi su u romajiju (japanski latinicom).
 - **ryūkyū** (琉球音階) — okinavska ljestvica, iz narodne glazbe Okinave. Ryūkyū je staro ime
   otočja.
 - **min'yō** (民謡音階) — ljestvica narodnih i dječjih pjesama.
-- **ritsu II** — ritsu (律音階), ljestvica dvorske glazbe gagaku (雅楽). Literatura je čita na
-  dva načina: d e g a h, što je isto kao yo, i d e g a c. ritsu II je drugo čitanje.
-- **yo** (陽音階) — "svijetla" ljestvica. Stoji i u grupi "osnovni".
+- **ritsu II** — d e g a c, uzlazni oblik ljestvice yo. Japanska literatura te tonove
+  navodi pod yo, ne pod ritsu. Na engleskoj stranici zove se yo ascending, a na japanskoj
+  yō onkai jōkōkei (陽音階（上行形）).
+- **yo** (陽音階) — "svijetla" ljestvica, d e g a h. Stoji i u grupi "osnovni". Iste tonove
+  ima ritsu (律音階), ljestvica dvorske glazbe gagaku (雅楽), pa se na engleskoj stranici u
+  ovoj grupi zove ritsu (yo).
 - **ryo** (呂音階) — drugi način dvorske glazbe, par ritsua.
 - **kumoi** (雲井調子) — ugođaj kotoa "među oblacima".
 - **miyako-bushi** (都節音階) — "gradski napjev", glazba gradova razdoblja Edo (1603–1868). Isto je što i in
@@ -53,7 +56,7 @@ izlog is a hiragana board that sings: a tap plays the syllable sung at its own p
 typed syllables become a short melody with its score. The voice is synthesized; the page
 contains no recorded voice.
 
-This is the edition of 7 November 2026. In it an oscillator plays the vowels of the synthesized voices, so a held note has no seam.
+This is the edition of 19 November 2026. In it an oscillator plays the vowels of the synthesized voices, so a held note has no seam.
 
 **Copyright and use.** © 2026 Unutra. All rights reserved. No license is granted: not for
 the code, the sound, or the look of the page. To use, copy, adapt or build izlog into
@@ -70,9 +73,10 @@ darker. All are on D with five tones; names are in romaji (Japanese in Latin let
 hirajōshi (平調子), "standard tuning", the most common koto tuning, turned into a scale in
 several ways by Western books: hirajōshi I follows Speed and Kostka & Payne (d e f a b),
 hirajōshi II follows Burrows (d f♯ g♯ a c♯). ryūkyū (琉球音階): the Okinawan scale. min'yō (民謡音階): the scale of
-folk and children's songs. ritsu (律音階): the scale of gagaku (雅楽) court music, read two ways
-in the literature, d e g a b (the same as yo) and d e g a c; ritsu II is the second. yo
-(陽音階): the "bright" scale, also in the basic group. ryo (呂音階): the other court-music mode,
+folk and children's songs. yo ascending (陽音階（上行形）): d e g a c,
+the ascending form of yo; Japanese sources list these notes under yo, not under ritsu.
+ritsu (yo): ritsu (律音階), the scale of gagaku (雅楽) court music, has the notes of yo
+(陽音階), the "bright" scale of the basic group: d e g a b. ryo (呂音階): the other court-music mode,
 ritsu's pair. kumoi (雲井調子): the koto tuning "among the clouds". miyako-bushi (都節音階):
 "city song", the music of Edo-period cities; the same as in (陰音階), the "shaded" scale, and the
 scale of the song sakura sakura (さくらさくら, "cherry blossom"). in ascending: in with c instead
