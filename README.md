@@ -4,7 +4,7 @@ izlog je ploča hiragane koja pjeva: dodir na slog pušta ga otpjevanog na njego
 upisani slogovi postaju kratka melodija s notnim zapisom. Glas je sintetiziran; stranica ne
 sadrži snimljeni glas.
 
-Ovo je izdanje od 19. studenoga 2026. Samoglasnike na sintetiziranim glasovima u njemu svira oscilator, pa držani ton nema šava.
+Ovo je izdanje od 28. studenoga 2026. Samoglasnike na sintetiziranim glasovima u njemu svira oscilator, pa držani ton nema šava.
 
 ## Autorska prava i korištenje
 
@@ -56,7 +56,7 @@ izlog is a hiragana board that sings: a tap plays the syllable sung at its own p
 typed syllables become a short melody with its score. The voice is synthesized; the page
 contains no recorded voice.
 
-This is the edition of 19 November 2026. In it an oscillator plays the vowels of the synthesized voices, so a held note has no seam.
+This is the edition of 28 November 2026. In it an oscillator plays the vowels of the synthesized voices, so a held note has no seam.
 
 **Copyright and use.** © 2026 Unutra. All rights reserved. No license is granted: not for
 the code, the sound, or the look of the page. To use, copy, adapt or build izlog into
